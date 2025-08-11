@@ -1,0 +1,20 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.outer{
+    height: 100px;
+    display: flex;
+}
+
+.outer > .left{
+    flex-basis: 50%;
+    background-color: red;
+}
+
+.outer > .right{
+    flex-basis: 50%;
+    background-color: yellow;
+}

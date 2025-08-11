@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.float{
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.box1{
+    height: 100px;
+    width: 150px;
+    background-color: red;
+    padding: 10px;
+    /* float: left; */
+    float: right;
+}
+
+.box2{
+    height: 200px;
+    padding: 10px;
+    background-color: yellow;
+}
+
+.clear{
+    margin-bottom: 20px;
+    text-align: center;
+}

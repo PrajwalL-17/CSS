@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    height: 300px;
+    width: 300px;
+    background-color: red;
+}
+
+.header > .box{
+    height: 150px;
+    width: 200px;
+    background-color: yellow;
+}
+
+.section{
+    height: 500px;
+    width: 500px;
+    background-color: red;
+    margin-top: 100px;
+}
+
+.section > .box2{
+    height: 50%;
+    width: 50%;
+    background-color: black;
+}
+
+.container{
+    height: 100vh;
+    background-color: green;
+}

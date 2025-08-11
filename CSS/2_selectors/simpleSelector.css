@@ -1,0 +1,45 @@
+
+
+/* ! 1.TagName Selector */
+
+header{
+    height: 150px;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+/* p{
+    color: red;
+} */
+
+/* ! 2.Id Selector */
+
+#f1{
+    color: green;
+}
+#f3{
+    color: red;
+}
+#f2{
+    color: blue;
+}
+
+/* ! 3.ClassName Selector */
+
+.box{
+    height: 200px;
+    width: 250px;
+    background-color: lightblue;
+}
+
+/* ! 4.Universal Selector */
+
+*{
+    font-style: italic;
+}
+
+/* ! 5.Group Selector */
+
+h1,h2,#p3{
+    text-decoration: underline;
+}

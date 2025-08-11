@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.outer{
+    height: 100vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inner{
+    height: 300px;
+    width: 300px;
+    background-color: antiquewhite;
+    padding: 20px;
+    /* overflow: hidden; */
+    /* overflow: scroll; */
+    /* overflow-y: scroll; */
+    overflow: auto;
+    cursor: grab;
+}
+
+::-webkit-scrollbar{
+    display: none;
+}

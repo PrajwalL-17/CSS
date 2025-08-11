@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.outer{
+    height: 100vh;
+    width: 100vw;
+    background-image: url(https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGEYpUShi7V3faeUNmQ6hpe-aRA1sSFxlceumddxY04XLFZjegrDbuP4UMBlpb3JU17IKREzJYvSPcTSmsp2FjNSYWeZCdMY_Zz__mMmmqSvZSQTRfmzIC-gNeQ34DGi2fz9Vz0PiXGVMy/w1200-h630-p-k-no-nu/nani-jersey-movie-stills+%25281%2529.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
